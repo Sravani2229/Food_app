@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food App - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="left">
+      <div class="logo"><tt>Lucky's Restaurant</tt></div>
+      <!-- <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav> -->
+    </div>
+
+    <div class="right">
+        <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <input id="main-search" class="search" placeholder="Search dishes (try 'biryani')"/>
+      <a class="cart-link" href="cart.html">🛒 <span id="cart-count">0</span></a>
+      <span class="username">👤 Username</span>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <h1 class="page-title">Explore Categories</h1>
+
+    <div class="big-cards">
+    
+      <article class="big-card">
+        <img src="https://i.pinimg.com/736x/67/cd/b3/67cdb33306dfb7f93a8753ecc3299ddf.jpg" alt="Biryanis">
+        <div class="card-body">
+          <h2>Biryanis</h2>
+          <p>Rich, aromatic rice dishes with spices and meat/veg options.</p>
+          <a class="more-link" href="biryanis.html">More →</a>
+        </div>
+      </article>
+
+      
+      <article class="big-card">
+        <img src="https://assets.zeezest.com/blogs/PROD_Veg-Food-Banner_1645021052320_thumb_300.jpeg" alt="Starters">
+        <div class="card-body">
+          <h2>Starters</h2>
+          <p>Crispy & spicy starters to begin your meal.</p>
+          <a class="more-link" href="starters.html">More →</a>
+        </div>
+      </article>
+
+    
+      <article class="big-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.HCZzyqgxDBciwFeD5LYTHAHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ice creams">
+        <div class="card-body">
+          <h2>Ice Creams</h2>
+          <p>Delicious frozen treats and flavours for everyone.</p>
+          <a class="more-link" href="icecreams.html">More →</a>
+        </div>
+      </article>
+
+    
+      <article class="big-card">
+        <img src="https://im.whatshot.in/img/2020/Feb/72121226-498948117614826-8031264195532029952-n-cropped-1581587607.jpg" alt="Other">
+        <div class="card-body">
+          <h2>Tiffins</h2>
+          <p>Special items, sweets, and chef recommendations.</p>
+          <a class="more-link" href="Tiffins.html">More →</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    © sravs
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- <script>
+    
+    document.getElementById('main-search').addEventListener('keyup', function(e){
+      if(e.key === 'Enter'){
+        alert('Search works inside category pages. Open a category and use the browser find (Ctrl+F) or check dishes.');
+      }
+    });
+  </script> -->
+</body>
+</html>

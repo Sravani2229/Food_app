@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Lucky's Restaurant</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            /* background:#f9f9f9; */
+            background-image: url("https://tse4.mm.bing.net/th/id/OIP.ZJjR9zkTEOwqr9MeJi6QzQHaEK?pid=Api&P=0&h=180");
+            color:#f5ebeb;
+        }
+
+
+        /* header{
+            background:#b11226;
+            color:white;
+            padding:20px 60px;
+        }
+        header h1{
+            font-size:32px;
+            letter-spacing:1px;
+        } */
+        a{
+            color:inherit;
+            text-decoration:none
+        }
+        .site-header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:12px 18px;
+            /* background:#ff4d4d; */
+            color:white;
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+        .site-header .left{
+            display:flex;
+            align-items:center;
+            gap:18px
+        }
+        .logo{
+            font-weight:800;
+            font-size:20px
+        }
+        .nav-links a{
+            margin-right:10px;
+            font-weight:600
+        }
+        .site-header .right{
+            display:flex;
+            align-items:center;
+            gap:12px
+        }
+        .search{
+            padding:7px 10px;
+            border-radius:8px;
+            border:none;
+            width:180px
+        }
+
+        .about{
+            display:flex;
+            flex-wrap:wrap;
+            gap:40px;
+            padding:60px;
+            align-items:center;
+            /* background:white; */
+        }
+        .about-text{
+            flex:1;
+            min-width:300px;
+        }
+        .about-text h2{
+            font-size:36px;
+            color:#b11226;
+            margin-bottom:20px;
+        }
+        .about-text p{
+            font-size:16px;
+            line-height:1.8;
+            margin-bottom:15px;
+        }
+        .about-text ul{
+            margin-top:15px;
+            padding-left:20px;
+        }
+        .about-text ul li{
+            margin-bottom:10px;
+        }
+        .about-image{
+            flex:1;
+            min-width:300px;
+        }
+        .about-image img{
+            width:100%;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .mission{
+            /* background:#fff3f3; */
+            padding:60px;
+            text-align:center;
+        }
+        .mission h2{
+            font-size:34px;
+            color:#b11226;
+            margin-bottom:20px;
+        }
+        .mission p{
+            max-width:900px;
+            margin:auto;
+            font-size:17px;
+            line-height:1.8;
+        }
+
+        .features{
+            padding:60px;
+            /* background:white; */
+        }
+        .features h2{
+            text-align:center;
+            font-size:34px;
+            color:#b11226;
+            margin-bottom:40px;
+        }
+        .feature-box{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+            gap:25px;
+        }
+        .card{
+            background:#f9f9f9;
+            padding:25px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 6px 15px rgba(0,0,0,0.08);
+            transition:0.3s;
+            color:black
+        }
+        .card:hover{
+            transform:translateY(-8px);
+        }
+        .card h3{
+            margin-bottom:10px;
+            color:#b11226;
+        }
+
+        /* Footer */
+        footer{
+            background:#222;
+            color:#ccc;
+            text-align:center;
+            padding:20px;
+            font-size:14px;
+        }
+
+        @media(max-width:768px){
+            .about{
+                padding:30px;
+            }
+            .mission, .features{
+                padding:30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="left">
+      <div class="logo"><tt>Lucky's Restaurant</tt></div>
+      <!-- <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav> -->
+    </div>
+
+    <div class="right">
+        <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <input id="main-search" class="search" placeholder="Search dishes (try 'biryani')" />
+      <a class="cart-link" href="cart.html">🛒 <span id="cart-count">0</span></a>
+      <span class="username">👤 Username</span>
+    </div>
+  </header>
+
+<section class="about">
+    <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+            Welcome to <strong>Lucky's Restaurant</strong>, where flavor meets tradition.
+            We are passionate about serving delicious, freshly prepared food that brings
+            people together. Inspired by authentic recipes and modern tastes, Lucky's
+            Restaurant is your perfect destination for memorable dining.
+        </p>
+        <p>
+            From rich biryanis and spicy curries to mouth‑watering starters and desserts,
+            every dish is crafted with high‑quality ingredients and love.
+        </p>
+        <ul>
+            <li> Fresh & quality ingredients</li>
+            <li> Hygienic kitchen & friendly staff</li>
+            <li> Dine‑in, takeaway & online delivery</li>
+        </ul>
+    </div>
+    <div class="about-image">
+        <img src="https://img.ctykit.com/cdn/mn-rochester/images/tr:w-900/dsc-6438-v1.jpg" alt="Lucky's Restaurant">
+    </div>
+</section>
+
+<section class="mission">
+    <h2>Our Mission</h2>
+    <p>
+        Our mission is to deliver exceptional taste and quality while creating a warm
+        and welcoming experience for every customer. At Lucky's Restaurant, food is not
+        just a meal – it’s an experience worth sharing.
+    </p>
+</section>
+
+<section class="features">
+    <h2>Why Choose Lucky's?</h2>
+    <div class="feature-box">
+        <div class="card">
+            <h3>Authentic Taste</h3>
+            <p>Traditional recipes prepared by expert chefs.</p>
+        </div>
+        <div class="card">
+            <h3>Fast Service</h3>
+            <p>Quick preparation and on‑time delivery.</p>
+        </div>
+        <div class="card">
+            <h3>Affordable Prices</h3>
+            <p>Delicious food that fits your budget.</p>
+        </div>
+        <div class="card">
+            <h3>Online Ordering</h3>
+            <p>Order easily like Swiggy & Zomato style apps.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Lucky's Restaurant. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ice Creams</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="left"><div class="logo">My Restaurant</div></div>
+    <div class="right">
+      <a href="index.html">← Home</a>
+      <a class="cart-link" href="cart.html">🛒 <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="category-page">
+    <h1>Ice Creams</h1>
+    <p class="subtitle">Creamy scoops — 8 delightful flavours</p>
+
+    <div class="dish-row">
+      <div class="dish-card" data-name="Vanilla Scoop">
+        <img src="https://img.freepik.com/premium-photo/luscious-vanilla-scoop-hot-day_1106454-28287.jpg?w=2000" alt="">
+        <h3>Vanilla Scoop</h3><p class="price">₹70</p>
+        <button onclick="addToCart('Vanilla Scoop',70,'https://img.freepik.com/premium-photo/luscious-vanilla-scoop-hot-day_1106454-28287.jpg?w=2000')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Chocolate Scoop">
+        <img src="https://png.pngtree.com/thumb_back/fw800/background/20221122/pngtree-chocolate-scoop-of-ice-cream-on-a-colored-backdrop-photo-image_15334528.jpg" alt="">
+        <h3>Chocolate Scoop</h3><p class="price">₹75</p>
+        <button onclick="addToCart('Chocolate Scoop',75,'https://png.pngtree.com/thumb_back/fw800/background/20221122/pngtree-chocolate-scoop-of-ice-cream-on-a-colored-backdrop-photo-image_15334528.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Strawberry Scoop">
+        <img src="https://static.vecteezy.com/system/resources/previews/042/654/891/non_2x/ai-generated-strawberry-ice-cream-scoops-in-white-bowl-free-png.png" alt="">
+        <h3>Strawberry Scoop</h3><p class="price">₹75</p>
+        <button onclick="addToCart('Strawberry Scoop',75,'https://static.vecteezy.com/system/resources/previews/042/654/891/non_2x/ai-generated-strawberry-ice-cream-scoops-in-white-bowl-free-png.png')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Butterscotch">
+        <img src="https://w7.pngwing.com/pngs/503/186/png-transparent-ice-cream-butterscotch-sorbet-white-chocolate-ice-cream-cream-food-frozen-dessert.png" alt="">
+        <h3>Butterscotch</h3><p class="price">₹80</p>
+        <button onclick="addToCart('Butterscotch',80,'https://w7.pngwing.com/pngs/503/186/png-transparent-ice-cream-butterscotch-sorbet-white-chocolate-ice-cream-cream-food-frozen-dessert.png')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Kulfi Falooda">
+        <img src="https://www.cookingwithsmita.net/wp-content/uploads/2019/04/Kulfi-Falooda-Recipe-Image-2-900x400.jpg" alt="">
+        <h3>Kulfi Falooda</h3><p class="price">₹90</p>
+        <button onclick="addToCart('Kulfi Falooda',90,'https://www.cookingwithsmita.net/wp-content/uploads/2019/04/Kulfi-Falooda-Recipe-Image-2-900x400.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Mango Scoop">
+        <img src="https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-mango-icecream-scoope-in-a-cup-ice-cream-png-image_14701431.png" alt="">
+        <h3>Mango Scoop</h3><p class="price">₹85</p>
+        <button onclick="addToCart('Mango Scoop',85,'https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-mango-icecream-scoope-in-a-cup-ice-cream-png-image_14701431.png')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Pistachio">
+        <img src="https://www.keep-calm-and-eat-ice-cream.com/wp-content/uploads/2022/09/Pistachio-ice-cream-hero-06-500x500.jpg" alt="">
+        <h3>Pistachio</h3><p class="price">₹95</p>
+        <button onclick="addToCart('Pistachio',95,'https://www.keep-calm-and-eat-ice-cream.com/wp-content/uploads/2022/09/Pistachio-ice-cream-hero-06-500x500.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Oreo Special">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.X008p0xRgZ-8eBLbmdDBmwHaK6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Oreo Special</h3><p class="price">₹95</p>
+        <button onclick="addToCart('Oreo Special',95,'https://tse3.mm.bing.net/th/id/OIP.X008p0xRgZ-8eBLbmdDBmwHaK6?rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© sravs</footer>
+  <script src="script.js"></script>
+</body>
+</html>

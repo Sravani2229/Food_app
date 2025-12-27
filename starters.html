@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Starters</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="left"><div class="logo">My Restaurant</div></div>
+    <div class="right">
+      <a href="index.html">← Home</a>
+      <a class="cart-link" href="cart.html">🛒 <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="category-page">
+    <h1>Starters</h1>
+    <p class="subtitle">Small bites, big taste — choose your starters</p>
+
+    <div class="dish-row">
+      <!-- 8 starter cards -->
+      <div class="dish-card" data-name="Chicken 65">
+        <img src="https://i.ytimg.com/vi/HVJH5MDYc3A/maxresdefault.jpg" alt="">
+        <h3>Chicken 65</h3>
+        <p class="price">₹140</p>
+        <button onclick="addToCart('Chicken 65',140,'https://i.ytimg.com/vi/HVJH5MDYc3A/maxresdefault.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Paneer 65">
+        <img src="https://i.ytimg.com/vi/gcqZteUmQko/maxresdefault.jpg" alt="">
+        <h3>Paneer 65</h3>
+        <p class="price">₹120</p>
+        <button onclick="addToCart('Paneer 65',120,'https://i.ytimg.com/vi/gcqZteUmQko/maxresdefault.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="French Fries">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/000/808/127/small_2x/french-fries-12.jpg" alt="">
+        <h3>French Fries</h3>
+        <p class="price">₹80</p>
+        <button onclick="addToCart('French Fries',80,'https://static.vecteezy.com/system/resources/thumbnails/000/808/127/small_2x/french-fries-12.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="veg munchurian">
+        <img src="https://news24online.com/wp-content/uploads/2022/12/Veg-Manchurian-Recipe.jpg" alt="">
+        <h3>Munchurian</h3>
+        <p class="price">₹160</p>
+        <button onclick="addToCart('Veg munchurian',160,'https://news24online.com/wp-content/uploads/2022/12/Veg-Manchurian-Recipe.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Veg Spring Roll">
+        <img src="https://www.connoisseurusveg.com/wp-content/uploads/2022/04/baked-spring-rolls-sq.jpg" alt="">
+        <h3>Veg Spring Roll</h3>
+        <p class="price">₹90</p>
+        <button onclick="addToCart('Veg Spring Roll',90,'https://www.connoisseurusveg.com/wp-content/uploads/2022/04/baked-spring-rolls-sq.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Noodles">
+        <img src="https://i.pinimg.com/originals/8e/fe/31/8efe31421363f399dd7ac5bfbc914b6b.jpg" alt="">
+        <h3>Noodles</h3>
+        <p class="price">₹130</p>
+        <button onclick="addToCart('Noodles',130,'https://i.pinimg.com/originals/8e/fe/31/8efe31421363f399dd7ac5bfbc914b6b.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Gobi 65">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.C0uwLNY5vZ4rsFDNba-QEgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Gobi 65</h3>
+        <p class="price">₹110</p>
+        <button onclick="addToCart('Gobi 65',110,'https://tse3.mm.bing.net/th/id/OIP.C0uwLNY5vZ4rsFDNba-QEgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Chicken Lollipop">
+        <img src="https://th.bing.com/th/id/R.f11be3c531d4fc07d43e3078a02129bf?rik=Pdq3CD94mjBomA&riu=http%3a%2f%2fspicyworld.in%2frecipeimages%2fchicken-lollipop.jpg&ehk=Dz7Lj67pDy03pILf9hDVVUIOHQW96MZANAqZE6%2focOM%3d&risl=&pid=ImgRaw&r=0" alt="">
+        <h3>Chicken Lollipop</h3>
+        <p class="price">₹150</p>
+        <button onclick="addToCart('Chicken Lollipop',150,'https://th.bing.com/th/id/R.f11be3c531d4fc07d43e3078a02129bf?rik=Pdq3CD94mjBomA&riu=http%3a%2f%2fspicyworld.in%2frecipeimages%2fchicken-lollipop.jpg&ehk=Dz7Lj67pDy03pILf9hDVVUIOHQW96MZANAqZE6%2focOM%3d&risl=&pid=ImgRaw&r=0')">ADD</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© sravs</footer>
+  <script src="script.js"></script>
+</body>
+</html>

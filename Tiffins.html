@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Others</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="left"><div class="logo">My Restaurant</div></div>
+    <div class="right">
+      <a href="index.html">← Home</a>
+      <a class="cart-link" href="cart.html">🛒 <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="category-page">
+    <h1>Tiffins</h1>
+    <p class="subtitle">Indian popular tiffins</p>
+
+    <div class="dish-row">
+      <div class="dish-card" data-name="Dosa">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.6Nx_C1m4YCujBiHe48YpHAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Dosa</h3><p class="price">₹100</p>
+        <button onclick="addToCart('Dosa',100,'https://tse1.explicit.bing.net/th/id/OIP.6Nx_C1m4YCujBiHe48YpHAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Idly">
+        <img src="https://img.freepik.com/premium-photo/idly-sambar-idli-with-sambhar-green-red-chutney-popular-south-indian-breakfast_999766-2544.jpg" alt="">
+        <h3>Idly</h3><p class="price">₹80</p>
+        <button onclick="addToCart('Idly',80,'https://img.freepik.com/premium-photo/idly-sambar-idli-with-sambhar-green-red-chutney-popular-south-indian-breakfast_999766-2544.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Masala Dosa">
+        <img src="https://th.bing.com/th/id/OIP.BJwK1TGMGt8oxpDDN14FVwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Masala Dosa</h3><p class="price">₹110</p>
+        <button onclick="addToCart('Masala Dosa',110,'https://th.bing.com/th/id/OIP.BJwK1TGMGt8oxpDDN14FVwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Vada">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.FdU-BqsXXz1a4ZUx0Xq1OAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Vada</h3><p class="price">₹180</p>
+        <button onclick="addToCart('Vada',120,'https://tse2.mm.bing.net/th/id/OIP.FdU-BqsXXz1a4ZUx0Xq1OAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Puri">
+        <img src="https://www.livofy.com/health/wp-content/uploads/2023/06/Untitled-design-1-2.png" alt="">
+        <h3>Puri</h3><p class="price">₹90</p>
+        <button onclick="addToCart('Puri',90,'https://www.livofy.com/health/wp-content/uploads/2023/06/Untitled-design-1-2.png')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Roti">
+        <img src="https://media.istockphoto.com/photos/indian-style-masala-bhindi-or-okra-also-known-as-ladyfingeralu-bhindi-picture-id1320485315?b=1&k=20&m=1320485315&s=170667a&w=0&h=gBGSeZgVhSMO0QznTOpLzXuV9yOKnBdOeEpNixyjJbU=" alt="">
+        <h3>Roti</h3><p class="price">₹130</p>
+        <button onclick="addToCart('Roti',130,'https://media.istockphoto.com/photos/indian-style-masala-bhindi-or-okra-also-known-as-ladyfingeralu-bhindi-picture-id1320485315?b=1&k=20&m=1320485315&s=170667a&w=0&h=gBGSeZgVhSMO0QznTOpLzXuV9yOKnBdOeEpNixyjJbU=')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Bonda">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2016/04/mysore-bonda-1.jpg" alt="">
+        <h3>Bonda</h3><p class="price">₹80</p>
+        <button onclick="addToCart('Bonda',80,'https://www.indianhealthyrecipes.com/wp-content/uploads/2016/04/mysore-bonda-1.jpg')">ADD</button>
+      </div>
+
+      <div class="dish-card" data-name="Paratha">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.Bysf1JumEPyu9AsYs6Y9ogHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Paratha</h3><p class="price">₹95</p>
+        <button onclick="addToCart('Paratha',95,'https://tse4.mm.bing.net/th/id/OIP.Bysf1JumEPyu9AsYs6Y9ogHaE8?rs=1&pid=ImgDetMain&o=7&rm=3')">ADD</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© sravs</footer>
+  <script src="script.js"></script>
+</body>
+</html>
